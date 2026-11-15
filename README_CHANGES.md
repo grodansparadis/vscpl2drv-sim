@@ -7,6 +7,7 @@ tagged, rename **Unreleased** to the version and date, and start a new
 
 ## Unreleased
 
+- The vscp submodule (vscp) points to the latest vscp master (d75d4f5c6)
 - Added submosule (874e28f)
 - Transfered from main repositiry (a11f3e0)
 - Initial commit (1e667ae)
